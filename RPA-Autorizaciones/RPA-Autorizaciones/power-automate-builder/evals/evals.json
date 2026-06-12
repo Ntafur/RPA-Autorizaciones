@@ -1,0 +1,26 @@
+{
+  "skill_name": "power-automate-builder",
+  "evals": [
+    {
+      "id": 1,
+      "name": "flujo-hibrido-portal-eps",
+      "prompt": "Necesito automatizar la consulta de estados de autorización en el portal de Compensar. Tengo un Excel con números de autorización pendientes que se actualiza a diario en SharePoint. El portal es de esos viejos tipo JSF donde los selectores se dañan. Quiero que corra solo todas las noches sin que nadie esté conectado y que al final me llegue un resumen por correo. Diséñame el flujo completo.",
+      "expected_output": "Los 5 bloques: diagrama con frontera Cloud/PAD, decisión híbrida justificada, doc técnico, código Robin con inyección JS por sufijo de ID + expresiones Cloud, guía con Machine Runtime unattended.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "flujo-cloud-adjuntos",
+      "prompt": "Ayúdame a crear un flujo en Power Automate que cuando llegue un correo de notificaciones@factuhospital.com con facturas adjuntas (PDF y XML), guarde los adjuntos en una carpeta de SharePoint organizada por mes y reenvíe el correo a auditoria@miempresa.com, pero sin las imágenes de la firma del correo.",
+      "expected_output": "Flujo solo-Cloud: trigger con condition, Filter array por isInline y extensión, mapeo correcto de name/contentBytes, carpeta por mes con convertTimeZone a hora Colombia, manejo de errores con scopes.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "duda-puntual-robin",
+      "prompt": "En PAD tengo un bucle que procesa una lista de facturas pero cuando una falla se detiene todo el flujo. ¿Cómo hago para que registre el error y siga con la siguiente factura? Dame el código.",
+      "expected_output": "Respuesta directa SIN el ritual de 5 bloques: patrón BLOCK/ON BLOCK ERROR dentro del LOOP con registro a CSV y continuación, en Robin pegable.",
+      "files": []
+    }
+  ]
+}
